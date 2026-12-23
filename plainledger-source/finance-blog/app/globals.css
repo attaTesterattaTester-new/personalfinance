@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b1f3a;
+  --color-emerald: #047857;
+  --color-mist: #f4f7f6;
+  --font-serif: var(--f-serif), Georgia, serif;
+  --font-sans: var(--f-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-lg leading-relaxed text-slate-800; }
+  h1, h2, h3 { @apply font-serif font-semibold leading-tight text-navy; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-emerald; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .kicker { @apply text-xs font-bold uppercase tracking-widest text-emerald; }
+  .link { @apply font-semibold text-emerald underline underline-offset-4; }
+  .btn { @apply rounded bg-emerald px-5 py-2.5 font-semibold text-white hover:bg-navy disabled:opacity-60; }
+  .card { @apply overflow-hidden rounded border border-slate-200 bg-white transition-shadow hover:shadow-lg; }
+  .field { @apply mt-1 block w-full rounded border border-slate-400 bg-white px-3 py-2 text-base text-slate-900; }
+  .prose { @apply max-w-2xl; }
+  .prose h2 { @apply mt-10 mb-3 scroll-mt-4 text-3xl; }
+  .prose h3 { @apply mt-7 mb-2 scroll-mt-4 text-2xl; }
+  .prose p, .prose ul, .prose ol, .prose table { @apply my-4; }
+  .prose ul { @apply list-disc pl-6; }
+  .prose ol { @apply list-decimal pl-6; }
+  .prose a { @apply text-emerald underline; }
+  .prose table { @apply block overflow-x-auto text-base; }
+  .prose th, .prose td { @apply border border-slate-300 px-3 py-2 text-left; }
+}

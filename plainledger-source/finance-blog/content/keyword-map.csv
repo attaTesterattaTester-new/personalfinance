@@ -1,0 +1,26 @@
+id,publish_week,status,category,intent,primary_keyword,secondary_keywords,proposed_title,url,note
+1,2027-01-04,proposed,budgeting,informational,family budgeting tips,budgeting tips for families,Family Budgeting Tips: Build a Plan Everyone Can Follow,/articles/family-budgeting-tips,Same intent so one article
+2,2027-01-04,proposed,saving-money,informational,saving money challenge,saving money chart; week saving plan,Saving Money Challenges With a Weekly Chart,/articles/saving-money-challenge,Confirm whether week saving plan means 52 weeks
+3,2027-01-11,proposed,saving-money,informational,clever ways to save money,,Clever Ways to Save Money on Everyday Costs,/articles/clever-ways-to-save-money,Keep distinct from college and family pieces
+4,2027-01-11,proposed,budgeting,informational,budgeting tips for young adults,,Budgeting Tips for Young Adults Starting Out,/articles/budgeting-tips-for-young-adults,
+5,2027-01-18,proposed,saving-money,informational,feeding a large family on a tight budget,,Feeding a Large Family on a Tight Budget,/articles/feeding-large-family-tight-budget,
+6,2027-01-18,proposed,budgeting,informational and shopping,cash budget binder,,Cash Budget Binder: How to Set One Up,/articles/cash-budget-binder,
+7,2027-01-25,proposed,saving-money,informational,best way to save money for kids,,The Best Way to Save Money for Kids Depends on the Goal,/articles/save-money-for-kids,Savings accounts focus
+8,2027-01-25,proposed,investing,informational,best investment plan for new born baby,children investment plan,Investing for a Newborn: 529s and Other Options,/articles/investment-plan-for-newborn,Investing focus so it does not compete with 7
+9,2027-02-01,proposed,saving-money,informational,how to save money in college,ways to save money in college,How to Save Money in College,/articles/how-to-save-money-in-college,Same intent so one article
+10,2027-02-01,proposed,investing,informational,5 year investment plan,,How to Make a 5-Year Investment Plan,/articles/5-year-investment-plan,
+11,2027-02-08,proposed,money-management,printable resource,printable money for kids,play money for kids; fake money for kids,Printable Play Money for Kids,/articles/printable-money-for-kids,Needs original artwork that does not resemble real currency
+12,2027-02-08,proposed,money-management,informational,learn to count money for adults,,Learn to Count US Money: A Guide for Adults,/articles/learn-to-count-money-adults,
+13,2027-02-15,proposed,money-management,informational,raise money for family in need,money for family,How to Raise Money for a Family in Need,/articles/raise-money-for-family-in-need,
+14,2027-02-15,proposed,money-management,informational,collecting money for family of coworker who passed away,,Collecting Money for a Late Coworker's Family,/articles/collect-money-for-coworker-family,Include wording examples
+15,2027-02-22,proposed,financial-planning,local,free financial advisor nyc,,Free Financial Help in NYC: Where to Look,/articles/free-financial-advisor-nyc,Verify each program; counselors differ from advisers
+16,2027-02-22,proposed - check intent,budgeting,informational,cash budget example,cash budget,Cash Budget Example: A Step-by-Step Walkthrough,/articles/cash-budget-example,Search results may mean business accounting
+17,2027-03-01,proposed - low priority,money-management,definition,time is money meaning,time is money; time is money quote,What Does Time Is Money Mean?,/articles/time-is-money-meaning,
+H1,,hold,money-management,opinion,money is everything,money is everything quotes; why money is everything; money is everything in life,,,Weak fit for a finance publication
+H2,,hold,saving-money,quotes,saving money quotes,,,,Only worth doing with verified attributions
+H3,,hold,personal-loans,brand research,is boost finance legit,boost finance; boost finance reviews; boost finance loans; boost finance loan; boost finance loans reviews; loans like boost finance,,,Needs verified company research before any claim
+X1,,excluded,,brand login or contact,boost finance login,boost finance phone number; boost finance phone,,,Visitors want the company itself
+X2,,excluded,,brand navigation,mariner finance,exeter finance; morgan stanley financial advisor; budget blinds; budget inn; save money live better,,,Visitors want a specific company
+X3,,excluded,,off niche,low budget modern 3 bedroom house design,low budget wedding stage decoration; low budget rustic wedding decor diy; low budget beauty salon interior design; low budget diy backyard wedding decorations; low budget simple house design; low budget floating deck ideas; low budget backyard designs with gravel; low budget simple two storey house design,,,Design and decor topics
+X4,,excluded,,off niche,time is money tattoo,,,,
+H4,,hold - need meaning,,unclear,nc money for parents,,,,North Carolina program or something else?

@@ -1,0 +1,17 @@
+export const calculators = [
+  { slug: "budget", name: "Monthly Budget Calculator", blurb: "See what is left after needs, wants and savings.",
+    how: ["Left over = take-home pay − needs − wants − savings. Each share is that amount divided by take-home pay.",
+      "A common rule of thumb splits pay 50% needs, 30% wants and 20% savings and extra debt payments. It is a starting point, not a requirement, and high housing costs can make it unrealistic."] },
+  { slug: "savings-goal", name: "Savings Goal Calculator", blurb: "Find the monthly deposit needed to reach a goal.",
+    how: ["The APY is converted to a monthly rate: i = (1 + APY)^(1/12) − 1. The deposit is (goal − current × (1+i)^n) × i ÷ ((1+i)^n − 1), for n months with deposits at month end.",
+      "Savings rates change and taxes on interest are not included."] },
+  { slug: "compound-interest", name: "Compound Interest Calculator", blurb: "Project growth with regular contributions.",
+    how: ["Balance = P(1+i)^n + C × ((1+i)^n − 1) ÷ i, where i is the annual rate ÷ 12, n is months, P is the starting amount and C is the month-end contribution.",
+      "A constant return is an assumption. Investments can lose value. Fees, taxes and inflation are not included."] },
+  { slug: "debt-payoff", name: "Debt Payoff Calculator", blurb: "Compare the avalanche and snowball methods.",
+    how: ["Each month interest of APR ÷ 12 is added, minimums are paid, and the rest goes to the target debt. Your total monthly payment stays the same as debts are cleared.",
+      "Lenders may calculate interest daily and lower minimum payments over time, so actual results will differ."] },
+  { slug: "emergency-fund", name: "Emergency Fund Calculator", blurb: "Set a cash cushion target and timeline.",
+    how: ["Target = essential monthly expenses × months of coverage. Time to reach it = the remaining gap ÷ monthly contribution, rounded up. Interest is ignored.",
+      "The right number of months depends on how stable your income is and who relies on it."] },
+];
